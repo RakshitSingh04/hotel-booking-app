@@ -1,0 +1,40 @@
+.hotel-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.lift {
+  width: 80px;
+  background: #333;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.floors-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.floor-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.room {
+  width: 45px;
+  height: 35px;
+  border: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+}
+
+.available { background-color: #d4edda; }
+.booked { background-color: #f8d7da; color: #721c24; }
